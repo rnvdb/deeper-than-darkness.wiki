@@ -12,4 +12,18 @@ it will spawn in the deep dark and if you are in creative you can grab the spawn
 structures:
 you can find structures that spawn throughout the world like the sculk house, deep dark ruined portal and the sculk castle that spawns in the deep dark.
 the ruined portal and the sculk house spawn in grassy areas like plains and forests.
-the sculk house has a new villager in it calles
+the sculk house has a new villager in it called the Sculker he can be gotten with a sculking table and trades 
+* reinforced deepslate
+* warden keys and
+* sculk miners
+
+sculk miner:
+the sculk miner is a special item crafted like a sign but instead of wood use sculk and sculk vein on the left side.
+the sculk miner is like efficiency 100 on all sculk blocks!
+
+infected water:
+infected water is the liquid found in the deep dark dimension and can be smelted into skulk!
+
+idea: you can make an iron farm and if you are using Create mod with it you can mechanical crafters to make buckets and then connect the output to a dispenser and make the dispenser collect the infected water (because it can make an infinite source) and connect that to a furnace
+smelting that and then use that sculk to get XP
+
