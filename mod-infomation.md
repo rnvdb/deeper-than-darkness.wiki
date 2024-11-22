@@ -27,3 +27,5 @@ infected water is the liquid found in the deep dark dimension and can be smelted
 idea: you can make an iron farm and if you are using Create mod with it you can mechanical crafters to make buckets and then connect the output to a dispenser and make the dispenser collect the infected water (because it can make an infinite source) and connect that to a furnace
 smelting that and then use that sculk to get XP
 
+I hope you enjoy the mod and bye!
+
